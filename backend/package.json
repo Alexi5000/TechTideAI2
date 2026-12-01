@@ -13,15 +13,15 @@
     "sprint": "tsx src/cli/run-sprint.ts"
   },
   "dependencies": {
-    "@fastify/cors": "^11.3.1",
+    "@fastify/cors": "^11.4.3",
     "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/rate-limit": "^11.3.0",
     "@opentelemetry/sdk-node": "^0.223.0",
     "@supabase/supabase-js": "^2.118.0",
     "@techtide/agents": "workspace:*",
     "@techtide/apis": "workspace:*",
     "dotenv": "^16.6.1",
-    "fastify": "^5.12.7",
+    "fastify": "^5.12.8",
     "zod": "^4.6.7"
   },
   "devDependencies": {
